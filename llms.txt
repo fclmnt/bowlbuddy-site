@@ -15,6 +15,7 @@
 ## Free features
 
 - Scoring: pin by pin on a ten-pin deck, ball by ball (pin counts), or final score only
+- Canadian five-pin bowling, chosen in Settings or per league: the V of pins worth 2-3-5-3-2, three balls a frame, clean-ups, the 15-point foul penalty and the 450 perfect game, with five-pin leaves (headpin, aces, chop, corners, splits); five-pin and ten-pin stats kept apart
 - Strike and spare in two taps; splits marked in red; fouls, gutters and the tenth frame handled; any frame can be edited
 - Sessions for league nights, tournaments and practice
 - Leagues with a league average truncated to a whole number, as leagues do
